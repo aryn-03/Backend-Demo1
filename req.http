@@ -1,0 +1,60 @@
+GET http://localhost:3000/user-api/users
+
+###
+POST http://localhost:3000/user-api/users
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"ravi",
+    "age":19
+}
+
+###
+PUT http://localhost:3000/user-api/users/id
+Content-Type: application/json
+
+{
+    "id":100,
+    "name":"ravi",
+    "age":20
+}
+
+
+###
+DELETE http://localhost:3000/user-api/users/100
+
+### read a user by id
+GET http://localhost:3000/user-api/users/100
+
+
+###----------------------------------------------------------------------------------------
+GET http://localhost:3000/product-api/products
+
+###
+GET http://localhost:3000/product-api/products/100
+
+###
+POST http://localhost:3000/product-api/products
+Content-Type: application/json
+
+{
+    "ProductId": 100,
+    "name": "Phone",
+    "price": 75000,
+    "brand": "Samsung"
+}
+
+###
+PUT http://localhost:3000/product-api/products/100
+Content-Type: application/json
+
+{
+    "ProductId": 100,
+    "name": "Phone",
+    "price": 75000,
+    "brand": "Vivo"
+}
+
+###
+DELETE http://localhost:3000/product-api/products/100
